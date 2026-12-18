@@ -1,0 +1,8 @@
+language	fleurs	recordings	hours	mean_frames	mean_units	mean_bits_per_unit	pooled_bits_per_unit
+english	en_us	647	1.774	492.7	247.3	3.203	3.209
+german	de_de	862	3.153	657.3	313.2	3.319	3.319
+dutch	nl_nl	364	0.969	478.0	263.5	3.494	3.515
+spanish	es_419	908	3.091	611.7	328.7	3.381	3.404
+french	fr_fr	676	1.951	518.5	269.4	3.527	3.542
+japanese	ja_jp	650	2.364	653.7	303.4	3.507	3.516
+mandarin	cmn_hans_cn	945	3.074	584.5	269.3	3.503	3.532

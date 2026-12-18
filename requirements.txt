@@ -1,0 +1,5 @@
+torch==2.14.0
+numpy==2.5.3
+transformers==5.26.0
+datasets==5.2.0
+soundfile==0.14.0
